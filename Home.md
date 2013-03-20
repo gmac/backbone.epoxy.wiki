@@ -1,4 +1,4 @@
-# Core Philosophy
+## Core Philosophy
 
 Epoxy.js definitely models itself after some great features in Knockout.js; however, it tries to balance between robust capabilities and low complexity. Here are some core philosophies behind Epoxy's design:
 
