@@ -36,5 +36,5 @@ Cleaned up version of Backbone.Epoxy's documentation, original source at [https:
 
 ## View bindings
 
-- [View Binding Handlers](./view-binding-handlers)
+- [View Binding Handlers](./view-binding-handlers.md)
 - [View Binding Filter](./view-binding-filters.md)
