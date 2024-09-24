@@ -245,7 +245,7 @@ A note about Collection sources: Epoxy bindings do not register a "change" event
 
 A hash table defining a view's computed properties. Computed view properties act as custom data routers: they assemble custom values from data available in the [binding context](#binding-context), and route formatted values. While this is conceptually similar to computed model attributes, computed view properties are unique in that they do not store their own data, nor do they trigger any events; they simply act as pass-throughs for modifying context data using the view's getBinding and setBinding API methods. Computed view properties are an excellent place to assemble view-specific display values and/or markup.
 
-Computed view properties may be declared with a [computed params](#computed-params) object, or as a getter function (uses [automatic dependency mapping](#automatic-dependency-mapping)). Computed view functions are called in the context of the view, so referencing this refers to the parent view.
+Computed view properties may be declared with a [computed params](https://github.com/gmac/backbone.epoxy/wiki/epoxy-model.md#computeds) object, or as a getter function (uses [automatic dependency mapping](https://github.com/gmac/backbone.epoxy/wiki/epoxy-model.md#automatic-dependency-mapping)). Computed view functions are called in the context of the view, so referencing this refers to the parent view.
 
 ```js
 var MyView = Backbone.Epoxy.View.extend({
