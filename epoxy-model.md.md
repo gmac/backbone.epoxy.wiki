@@ -147,7 +147,7 @@ Removes all computed properties on the model and cleans up their bound events. C
 
 `model.computeds`
 
-A hash table declaring computed attributes to be automatically added to a model instance by **initComputeds**. Uses **[addComputed](#addcomputed)** to create computed attributes. Computeds may be declared with a [computed params](#addcomputed--params) object, or as a getter function (uses [automatic dependency mapping](#automatic-dependency-mapping-with-computed-views)).
+A hash table declaring computed attributes to be automatically added to a model instance by **initComputeds**. Uses **[addComputed](#addcomputed)** to create computed attributes. Computeds may be declared with a [computed params](#addcomputed--params) object, or as a getter function (uses [automatic dependency mapping](#automatic-dependency-mapping)).
 
 ```js
 var ComputedModel = Backbone.Epoxy.Model.extend({
