@@ -81,7 +81,7 @@ Also note that view bindings are baked at the time they are applied. All relatio
 
 `view.bindingFilters`
 
-A hash table defining a view's custom binding filters. Binding filters are used to format model data for display within the view. While Epoxy includes a core set of basic [binding filters](#view-binding-filters) for common formatting operations; developers are also encouraged to extend their views with custom binding filters as needed.
+A hash table defining a view's custom binding filters. Binding filters are used to format model data for display within the view. While Epoxy includes a core set of basic [binding filters](#bindingfilters) for common formatting operations; developers are also encouraged to extend their views with custom binding filters as needed.
 
 Filters are added with a name string and a filter function or methods object. All filter arguments are pre-processed, so you may safely use conditional logic in filters without breaking automated dependency maps. All filtering functions are called anonymously and operate in global scope.
 
@@ -126,7 +126,7 @@ var BindingView = Backbone.Epoxy.View.extend({
 
 `view.bindingHandlers`
 
-A hash table defining a view's custom binding handlers. Binding handlers are used to apply binding data to elements in the view. While Epoxy includes a core set of basic [binding handlers](#view-binding-handlers) for managing an element's content and formatting, developers are encouraged to extend their views with customized binding handlers as needed.
+A hash table defining a view's custom binding handlers. Binding handlers are used to apply binding data to elements in the view. While Epoxy includes a core set of basic [binding handlers](#bindinghandlers) for managing an element's content and formatting, developers are encouraged to extend their views with customized binding handlers as needed.
 
 To declare binding handlers, define a new property on the **bindingHandlers** hash with a params object defining **set** and **get** function properties:
 
@@ -285,7 +285,7 @@ Like computed model attributes, computed view properties must map dependencies b
 
 `view.getBinding(attribute)`
 
-Gets data through the view's [binding context](#view-binding-context). The **getBinding** method may request any data attribute name available to binding declarations. This applies to data sources (referenced as "$source"), model attributes (referenced as "attribute" or "source\_attribute"), and [computed view properties](#computeds).
+Gets data through the view's [binding context](#binding-context). The **getBinding** method may request any data attribute name available to binding declarations. This applies to data sources (referenced as "$source"), model attributes (referenced as "attribute" or "source\_attribute"), and [computed view properties](#computeds).
 
 ## remove
 
@@ -303,7 +303,7 @@ Removes and cleans up all bindings applied to the view. All binding hooks will b
 
 `view.setBinding(attribute, value)`
 
-Sets data through the view's [binding context](#view-binding-context). The **setBinding** method may submit data to any model attribute name available to binding declarations. The submitted data value will pass through binding context routers for storage in the connected data model.
+Sets data through the view's [binding context](#binding-context). The **setBinding** method may submit data to any model attribute name available to binding declarations. The submitted data value will pass through binding context routers for storage in the connected data model.
 
 ## setterOptions
 
@@ -315,4 +315,4 @@ Specifies an options object to be passed into all bound setters within the view.
 
 `view.viewModel`
 
-References a model for storing view-specific data. This may be an instance of Backbone.Model or Epoxy.Model, and may be passed into the view through constructor options. A view model instance and all of its attributes will be added to the view's [binding context](#view-binding-context) for use in bindings. While there is nothing exceptionally unique about this model instance, it offers a compositional benefit for organizing stateful and operational data within a view structure.
+References a model for storing view-specific data. This may be an instance of Backbone.Model or Epoxy.Model, and may be passed into the view through constructor options. A view model instance and all of its attributes will be added to the view's [binding context](#binding-context) for use in bindings. While there is nothing exceptionally unique about this model instance, it offers a compositional benefit for organizing stateful and operational data within a view structure.
