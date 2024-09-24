@@ -21,7 +21,7 @@ Binding filters provide a layer of flexibility for formatting data attributes di
 <span data-bind="toggle:not(firstName)">Please enter a first name.</span>
 ```
 
-Binding filters may be parameterized with any data attribute(s) available in the [binding context](#view-binding-context), or with primitive values (String, Number, or Boolean). However, binding filters may **NOT** be nested within one another — this is very deliberate: application logic does not belong within binding declarations. If you need to perform multi-pass value formatting, that work should be done in a computed property, or else applied as a custom binding handler.
+Binding filters may be parameterized with any data attribute(s) available in the [binding context](#binding-context), or with primitive values (String, Number, or Boolean). However, binding filters may **NOT** be nested within one another — this is very deliberate: application logic does not belong within binding declarations. If you need to perform multi-pass value formatting, that work should be done in a computed property, or else applied as a custom binding handler.
 
 See view [bindingFilters](#view-binding-filters) for process on defining your own custom filters.
 
